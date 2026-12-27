@@ -1,0 +1,2 @@
+query_id,fines,fine_amount_eur,paid_amount_eur,postal_expense_eur,postal_expense_on_unpaid_eur,fine_amount_collected_no_payment_eur,fine_amount_unpaid_not_collected_eur
+PV-06,129583,5634188.22,3010378.07,1039704.46,803491.67,2410418.63,882680.82

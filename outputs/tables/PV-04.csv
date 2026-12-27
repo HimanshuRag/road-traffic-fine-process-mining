@@ -1,0 +1,6 @@
+query_id,outcome_code,outcome,fines,pct_of_fines,fine_amount_eur,paid_amount_eur
+PV-04,A,Paid before the fine was sent,46383,30.85,1735547.98,1737087.94
+PV-04,C,"Sent, paid, not sent to collection",21206,14.1,971695.11,1748666.75
+PV-04,D,Sent to collection after a payment,2126,1.41,99691.1,115709.84
+PV-04,E,"Sent to collection, no payment recorded",56887,37.83,2793883.63,0.0
+PV-04,F,"Sent, no payment, not sent to collection",23768,15.81,1123033.82,0.0

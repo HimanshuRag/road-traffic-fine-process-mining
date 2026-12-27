@@ -1,0 +1,5 @@
+query_id,payment_stage,fines,pct_of_c
+PV-08,After penalty,11808,63.04
+PV-08,"After notification, before penalty",3339,17.83
+PV-08,"After sending, before notification",3092,16.51
+PV-08,Before sending,491,2.62

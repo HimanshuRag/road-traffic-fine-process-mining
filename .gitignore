@@ -1,0 +1,21 @@
+# Derived event log (about 30 MB, rebuilt by scripts/prepare_events.py)
+data/events.csv
+
+# Generated SQLite database (about 82 MB)
+outputs/*.db
+outputs/*.sqlite
+*.sqlite-journal
+
+# Raw download archives, if saved locally
+*.zip
+_raw/
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# OS
+.DS_Store

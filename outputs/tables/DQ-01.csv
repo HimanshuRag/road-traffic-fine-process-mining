@@ -1,0 +1,2 @@
+check_id,check_name,events,cases,first_event_date,last_event_date,distinct_activities,events_per_case
+DQ-01,Log profile,561470,150370,2000-01-01,2013-06-18,11,3.734

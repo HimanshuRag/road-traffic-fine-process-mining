@@ -1,0 +1,2 @@
+query_id,years,avg_fines_created,avg_fines_sent,avg_sent_after_60_days,avg_sent_after_90_days,avg_fines_notified
+AU-02,5,10964.0,7321.0,5159.0,3207.0,5588.0

@@ -1,0 +1,4 @@
+scenario,hourly_cost_eur,dispatch_fines_flagged_per_year,dispatch_minutes_saved_per_fine,dispatch_hours_saved_per_year,dispatch_value_eur_per_year,notified_fines_per_year,unpaid_notified_fines_per_year,reminder_reach,reminder_extra_payment_share,reminder_extra_payers_per_year,appeals_without_result_per_year,appeal_review_minutes,appeal_review_hours_per_year,appeal_review_value_eur_per_year
+low,20,5159,2,172.0,3439,5588,5264,0.5,0.02,52.6,236.6,5,19.7,394
+base,25,5159,4,343.9,8598,5588,5264,0.7,0.05,184.2,236.6,10,39.4,986
+high,30,5159,6,515.9,15477,5588,5264,0.9,0.08,379.0,236.6,15,59.2,1775

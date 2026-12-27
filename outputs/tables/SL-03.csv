@@ -1,0 +1,4 @@
+query_id,cohort,fines_sent,sent_after_90_days,pct_sent_after_90_days,sent_after_120_days,pct_sent_after_120_days
+SL-03,Created after 2010-06-18,13004,1194,9.18,543,4.18
+SL-03,Mature cohort,90983,48578,53.39,26012,28.59
+SL-03,Full log,103987,49772,47.86,26555,25.54

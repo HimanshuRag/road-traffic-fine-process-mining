@@ -1,0 +1,7 @@
+query_id,dispatch_band,fines_sent,pct_sent_paid,pct_sent_to_collection,pct_unpaid_not_collected
+SL-04,1. 0-30 days,4412,20.8,68.5,10.7
+SL-04,2. 31-60 days,18954,21.7,65.1,13.1
+SL-04,3. 61-90 days,19039,19.1,60.0,21.0
+SL-04,4. 91-120 days,22566,19.1,55.6,25.3
+SL-04,5. 121-150 days,23826,22.8,50.0,27.2
+SL-04,6. 151+ days,2186,14.5,51.9,33.6

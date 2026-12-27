@@ -1,0 +1,11 @@
+query_id,variant_rank,variant,cases,pct_of_cases
+PV-02,1,Create Fine > Send Fine > Insert Fine Notification > Add penalty > Send for Credit Collection,56482,37.56
+PV-02,2,Create Fine > Payment,46371,30.84
+PV-02,3,Create Fine > Send Fine,20385,13.56
+PV-02,4,Create Fine > Send Fine > Insert Fine Notification > Add penalty > Payment,9520,6.33
+PV-02,5,Create Fine > Send Fine > Insert Fine Notification > Add penalty > Payment > Payment,3736,2.48
+PV-02,6,Create Fine > Send Fine > Insert Fine Notification > Payment > Add penalty > Payment,3301,2.2
+PV-02,7,Create Fine > Send Fine > Payment,3131,2.08
+PV-02,8,Create Fine > Send Fine > Insert Fine Notification > Insert Date Appeal to Prefecture > Add penalty > Send Appeal to Prefecture,2497,1.66
+PV-02,9,Create Fine > Send Fine > Insert Fine Notification > Add penalty > Payment > Send for Credit Collection,1515,1.01
+PV-02,10,Create Fine > Send Fine > Insert Fine Notification > Payment > Add penalty > Send for Credit Collection,522,0.35

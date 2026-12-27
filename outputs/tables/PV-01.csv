@@ -1,0 +1,2 @@
+query_id,distinct_variants,cases_in_top_3,pct_in_top_3,cases_in_top_10,pct_in_top_10,variants_seen_once
+PV-01,231,123238,81.96,147460,98.06,100

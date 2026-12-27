@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<bpmn:definitions xmlns:bpmn="http://www.omg.org/spec/BPMN/20100524/MODEL" xmlns:bpmndi="http://www.omg.org/spec/BPMN/20100524/DI" xmlns:dc="http://www.omg.org/spec/DD/20100524/DC" xmlns:di="http://www.omg.org/spec/DD/20100524/DI" id="Definitions_Process_AsIs" targetNamespace="https://github.com/HimanshuRag/road-traffic-fine-process-mining" exporter="Hand-authored BPMN 2.0 XML">
+  <bpmn:process id="Process_AsIs" name="Road traffic fine management - As-Is" isExecutable="false">
+    <bpmn:startEvent id="Start_1" name="Fine created"><bpmn:outgoing>F1</bpmn:outgoing></bpmn:startEvent>
+    <bpmn:exclusiveGateway id="Gw_PaidEarly" name="Paid before sending?"><bpmn:incoming>F1</bpmn:incoming><bpmn:outgoing>F2</bpmn:outgoing><bpmn:outgoing>F3</bpmn:outgoing></bpmn:exclusiveGateway>
+    <bpmn:task id="Task_Send" name="Send fine by post"><bpmn:incoming>F3</bpmn:incoming><bpmn:outgoing>F4</bpmn:outgoing></bpmn:task>
+    <bpmn:exclusiveGateway id="Gw_Notified" name="Notification recorded?"><bpmn:incoming>F4</bpmn:incoming><bpmn:outgoing>F5</bpmn:outgoing><bpmn:outgoing>F6</bpmn:outgoing></bpmn:exclusiveGateway>
+    <bpmn:exclusiveGateway id="Gw_Within60" name="Paid or appealed within 60 days?"><bpmn:incoming>F6</bpmn:incoming><bpmn:outgoing>F7</bpmn:outgoing><bpmn:outgoing>F8</bpmn:outgoing><bpmn:outgoing>F12</bpmn:outgoing></bpmn:exclusiveGateway>
+    <bpmn:task id="Task_Appeal" name="Appeal to prefecture or judge"><bpmn:incoming>F8</bpmn:incoming><bpmn:outgoing>F9</bpmn:outgoing></bpmn:task>
+    <bpmn:exclusiveGateway id="Gw_Result" name="Appeal result recorded?"><bpmn:incoming>F9</bpmn:incoming><bpmn:outgoing>F10</bpmn:outgoing><bpmn:outgoing>F11</bpmn:outgoing></bpmn:exclusiveGateway>
+    <bpmn:task id="Task_Penalty" name="Add penalty (day 60 after notification)"><bpmn:incoming>F12</bpmn:incoming><bpmn:outgoing>F13</bpmn:outgoing></bpmn:task>
+    <bpmn:exclusiveGateway id="Gw_PaidLater" name="Paid later?"><bpmn:incoming>F13</bpmn:incoming><bpmn:outgoing>F14</bpmn:outgoing><bpmn:outgoing>F15</bpmn:outgoing></bpmn:exclusiveGateway>
+    <bpmn:task id="Task_Collect" name="Send for credit collection"><bpmn:incoming>F15</bpmn:incoming><bpmn:outgoing>F16</bpmn:outgoing></bpmn:task>
+    <bpmn:endEvent id="End_Paid" name="Closed: paid"><bpmn:incoming>F2</bpmn:incoming><bpmn:incoming>F7</bpmn:incoming><bpmn:incoming>F11</bpmn:incoming><bpmn:incoming>F14</bpmn:incoming></bpmn:endEvent>
+    <bpmn:endEvent id="End_Unresolved" name="Sent, no payment, not collected"><bpmn:incoming>F5</bpmn:incoming><bpmn:incoming>F10</bpmn:incoming></bpmn:endEvent>
+    <bpmn:endEvent id="End_Collection" name="Handed to collection agency"><bpmn:incoming>F16</bpmn:incoming></bpmn:endEvent>
+    <bpmn:sequenceFlow id="F1" sourceRef="Start_1" targetRef="Gw_PaidEarly" />
+    <bpmn:sequenceFlow id="F2" name="Yes (29.79% of mature cohort)" sourceRef="Gw_PaidEarly" targetRef="End_Paid" />
+    <bpmn:sequenceFlow id="F3" name="No" sourceRef="Gw_PaidEarly" targetRef="Task_Send" />
+    <bpmn:sequenceFlow id="F4" sourceRef="Task_Send" targetRef="Gw_Notified" />
+    <bpmn:sequenceFlow id="F5" name="No" sourceRef="Gw_Notified" targetRef="End_Unresolved" />
+    <bpmn:sequenceFlow id="F6" name="Yes" sourceRef="Gw_Notified" targetRef="Gw_Within60" />
+    <bpmn:sequenceFlow id="F7" name="Paid" sourceRef="Gw_Within60" targetRef="End_Paid" />
+    <bpmn:sequenceFlow id="F8" name="Appeal" sourceRef="Gw_Within60" targetRef="Task_Appeal" />
+    <bpmn:sequenceFlow id="F9" sourceRef="Task_Appeal" targetRef="Gw_Result" />
+    <bpmn:sequenceFlow id="F10" name="No (76.9% of sent appeals)" sourceRef="Gw_Result" targetRef="End_Unresolved" />
+    <bpmn:sequenceFlow id="F11" name="Yes" sourceRef="Gw_Result" targetRef="End_Paid" />
+    <bpmn:sequenceFlow id="F12" name="No: penalty on day 60" sourceRef="Gw_Within60" targetRef="Task_Penalty" />
+    <bpmn:sequenceFlow id="F13" sourceRef="Task_Penalty" targetRef="Gw_PaidLater" />
+    <bpmn:sequenceFlow id="F14" name="Yes" sourceRef="Gw_PaidLater" targetRef="End_Paid" />
+    <bpmn:sequenceFlow id="F15" name="No (median 488 days after penalty)" sourceRef="Gw_PaidLater" targetRef="Task_Collect" />
+    <bpmn:sequenceFlow id="F16" sourceRef="Task_Collect" targetRef="End_Collection" />
+  </bpmn:process>
+  <bpmndi:BPMNDiagram id="Diagram_Process_AsIs">
+    <bpmndi:BPMNPlane id="Plane_Process_AsIs" bpmnElement="Process_AsIs">
+      <bpmndi:BPMNShape id="Start_1_di" bpmnElement="Start_1"><dc:Bounds x="160" y="302" width="36" height="36" /></bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Gw_PaidEarly_di" bpmnElement="Gw_PaidEarly" isMarkerVisible="true"><dc:Bounds x="260" y="295" width="50" height="50" /></bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Task_Send_di" bpmnElement="Task_Send"><dc:Bounds x="380" y="280" width="100" height="80" /></bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Gw_Notified_di" bpmnElement="Gw_Notified" isMarkerVisible="true"><dc:Bounds x="540" y="295" width="50" height="50" /></bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Gw_Within60_di" bpmnElement="Gw_Within60" isMarkerVisible="true"><dc:Bounds x="680" y="295" width="50" height="50" /></bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Task_Appeal_di" bpmnElement="Task_Appeal"><dc:Bounds x="800" y="130" width="100" height="80" /></bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Gw_Result_di" bpmnElement="Gw_Result" isMarkerVisible="true"><dc:Bounds x="960" y="145" width="50" height="50" /></bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Task_Penalty_di" bpmnElement="Task_Penalty"><dc:Bounds x="800" y="280" width="100" height="80" /></bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Gw_PaidLater_di" bpmnElement="Gw_PaidLater" isMarkerVisible="true"><dc:Bounds x="960" y="295" width="50" height="50" /></bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Task_Collect_di" bpmnElement="Task_Collect"><dc:Bounds x="1080" y="280" width="100" height="80" /></bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="End_Paid_di" bpmnElement="End_Paid"><dc:Bounds x="1240" y="172" width="36" height="36" /></bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="End_Unresolved_di" bpmnElement="End_Unresolved"><dc:Bounds x="1240" y="472" width="36" height="36" /></bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="End_Collection_di" bpmnElement="End_Collection"><dc:Bounds x="1240" y="302" width="36" height="36" /></bpmndi:BPMNShape>
+      <bpmndi:BPMNEdge id="F1_di" bpmnElement="F1"><di:waypoint x="196" y="320" /><di:waypoint x="260" y="320" /></bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="F2_di" bpmnElement="F2"><di:waypoint x="285" y="295" /><di:waypoint x="285" y="190" /><di:waypoint x="1240" y="190" /></bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="F3_di" bpmnElement="F3"><di:waypoint x="310" y="320" /><di:waypoint x="380" y="320" /></bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="F4_di" bpmnElement="F4"><di:waypoint x="480" y="320" /><di:waypoint x="540" y="320" /></bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="F5_di" bpmnElement="F5"><di:waypoint x="565" y="345" /><di:waypoint x="565" y="490" /><di:waypoint x="1240" y="490" /></bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="F6_di" bpmnElement="F6"><di:waypoint x="590" y="320" /><di:waypoint x="680" y="320" /></bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="F7_di" bpmnElement="F7"><di:waypoint x="705" y="295" /><di:waypoint x="705" y="190" /><di:waypoint x="1240" y="190" /></bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="F8_di" bpmnElement="F8"><di:waypoint x="705" y="295" /><di:waypoint x="705" y="170" /><di:waypoint x="800" y="170" /></bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="F9_di" bpmnElement="F9"><di:waypoint x="900" y="170" /><di:waypoint x="960" y="170" /></bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="F10_di" bpmnElement="F10"><di:waypoint x="985" y="195" /><di:waypoint x="985" y="490" /><di:waypoint x="1240" y="490" /></bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="F11_di" bpmnElement="F11"><di:waypoint x="1010" y="170" /><di:waypoint x="1240" y="190" /></bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="F12_di" bpmnElement="F12"><di:waypoint x="730" y="320" /><di:waypoint x="800" y="320" /></bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="F13_di" bpmnElement="F13"><di:waypoint x="900" y="320" /><di:waypoint x="960" y="320" /></bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="F14_di" bpmnElement="F14"><di:waypoint x="985" y="295" /><di:waypoint x="985" y="190" /><di:waypoint x="1240" y="190" /></bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="F15_di" bpmnElement="F15"><di:waypoint x="1010" y="320" /><di:waypoint x="1080" y="320" /></bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="F16_di" bpmnElement="F16"><di:waypoint x="1180" y="320" /><di:waypoint x="1240" y="320" /></bpmndi:BPMNEdge>
+    </bpmndi:BPMNPlane>
+  </bpmndi:BPMNDiagram>
+</bpmn:definitions>

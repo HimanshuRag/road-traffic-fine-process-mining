@@ -1,0 +1,6 @@
+query_id,creation_year,fines_created,fines_sent,sent_after_60_days,sent_after_90_days,fines_notified,unresolved_no_notification
+AU-01,2007,11290,7323,6813,4783,5313,1966
+AU-01,2008,12206,8129,6525,3433,5993,2070
+AU-01,2009,13018,8449,7907,6014,6299,2078
+AU-01,2010,8001,5365,2880,1061,4200,1123
+AU-01,2011,10306,7341,1669,745,6134,1128

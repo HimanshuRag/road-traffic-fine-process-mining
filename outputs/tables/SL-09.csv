@@ -1,0 +1,3 @@
+query_id,milestone,cases,pct_within_2_years,pct_within_3_years,pct_within_4_years
+SL-09,Send for Credit Collection,48516,71.3,95.6,99.6
+SL-09,First Payment,54598,98.6,99.9,100.0

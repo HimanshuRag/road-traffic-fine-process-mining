@@ -1,0 +1,1584 @@
+{
+  "AU-01": [
+    {
+      "query_id": "AU-01",
+      "creation_year": "2007",
+      "fines_created": 11290,
+      "fines_sent": 7323,
+      "sent_after_60_days": 6813,
+      "sent_after_90_days": 4783,
+      "fines_notified": 5313,
+      "unresolved_no_notification": 1966
+    },
+    {
+      "query_id": "AU-01",
+      "creation_year": "2008",
+      "fines_created": 12206,
+      "fines_sent": 8129,
+      "sent_after_60_days": 6525,
+      "sent_after_90_days": 3433,
+      "fines_notified": 5993,
+      "unresolved_no_notification": 2070
+    },
+    {
+      "query_id": "AU-01",
+      "creation_year": "2009",
+      "fines_created": 13018,
+      "fines_sent": 8449,
+      "sent_after_60_days": 7907,
+      "sent_after_90_days": 6014,
+      "fines_notified": 6299,
+      "unresolved_no_notification": 2078
+    },
+    {
+      "query_id": "AU-01",
+      "creation_year": "2010",
+      "fines_created": 8001,
+      "fines_sent": 5365,
+      "sent_after_60_days": 2880,
+      "sent_after_90_days": 1061,
+      "fines_notified": 4200,
+      "unresolved_no_notification": 1123
+    },
+    {
+      "query_id": "AU-01",
+      "creation_year": "2011",
+      "fines_created": 10306,
+      "fines_sent": 7341,
+      "sent_after_60_days": 1669,
+      "sent_after_90_days": 745,
+      "fines_notified": 6134,
+      "unresolved_no_notification": 1128
+    }
+  ],
+  "AU-02": [
+    {
+      "query_id": "AU-02",
+      "years": 5,
+      "avg_fines_created": 10964.0,
+      "avg_fines_sent": 7321.0,
+      "avg_sent_after_60_days": 5159.0,
+      "avg_sent_after_90_days": 3207.0,
+      "avg_fines_notified": 5588.0
+    }
+  ],
+  "AU-03": [
+    {
+      "query_id": "AU-03",
+      "notified_fines": 70182,
+      "paid_between_notification_and_penalty": 3868,
+      "unpaid_when_penalty_added": 66100,
+      "pct_unpaid_when_penalty_added": 94.2
+    }
+  ],
+  "AU-04": [
+    {
+      "query_id": "AU-04",
+      "appeals_sent": 4141,
+      "appeals_with_result": 956,
+      "appeals_without_result": 3185,
+      "pct_without_result": 76.9
+    }
+  ],
+  "AU-05": [
+    {
+      "query_id": "AU-05",
+      "creation_year": "2000",
+      "unresolved_no_notification": 292,
+      "fine_amount_eur": 13358.15,
+      "postal_expense_eur": 2658.76
+    },
+    {
+      "query_id": "AU-05",
+      "creation_year": "2001",
+      "unresolved_no_notification": 790,
+      "fine_amount_eur": 36806.97,
+      "postal_expense_eur": 5612.38
+    },
+    {
+      "query_id": "AU-05",
+      "creation_year": "2002",
+      "unresolved_no_notification": 2063,
+      "fine_amount_eur": 91728.0,
+      "postal_expense_eur": 20903.48
+    },
+    {
+      "query_id": "AU-05",
+      "creation_year": "2003",
+      "unresolved_no_notification": 749,
+      "fine_amount_eur": 41579.9,
+      "postal_expense_eur": 7788.52
+    },
+    {
+      "query_id": "AU-05",
+      "creation_year": "2004",
+      "unresolved_no_notification": 1906,
+      "fine_amount_eur": 67108.65,
+      "postal_expense_eur": 21626.8
+    },
+    {
+      "query_id": "AU-05",
+      "creation_year": "2005",
+      "unresolved_no_notification": 2092,
+      "fine_amount_eur": 75519.0,
+      "postal_expense_eur": 23820.9
+    },
+    {
+      "query_id": "AU-05",
+      "creation_year": "2006",
+      "unresolved_no_notification": 2302,
+      "fine_amount_eur": 85628.0,
+      "postal_expense_eur": 26153.5
+    },
+    {
+      "query_id": "AU-05",
+      "creation_year": "2007",
+      "unresolved_no_notification": 1966,
+      "fine_amount_eur": 75464.0,
+      "postal_expense_eur": 26152.8
+    },
+    {
+      "query_id": "AU-05",
+      "creation_year": "2008",
+      "unresolved_no_notification": 2070,
+      "fine_amount_eur": 86559.0,
+      "postal_expense_eur": 28149.2
+    },
+    {
+      "query_id": "AU-05",
+      "creation_year": "2009",
+      "unresolved_no_notification": 2078,
+      "fine_amount_eur": 90616.0,
+      "postal_expense_eur": 28291.7
+    },
+    {
+      "query_id": "AU-05",
+      "creation_year": "2010",
+      "unresolved_no_notification": 1123,
+      "fine_amount_eur": 52011.0,
+      "postal_expense_eur": 15648.9
+    },
+    {
+      "query_id": "AU-05",
+      "creation_year": "2011",
+      "unresolved_no_notification": 1128,
+      "fine_amount_eur": 55907.0,
+      "postal_expense_eur": 19849.1
+    },
+    {
+      "query_id": "AU-05",
+      "creation_year": "2012",
+      "unresolved_no_notification": 374,
+      "fine_amount_eur": 24304.0,
+      "postal_expense_eur": 8391.52
+    },
+    {
+      "query_id": "AU-05",
+      "creation_year": "2013",
+      "unresolved_no_notification": 966,
+      "fine_amount_eur": 76307.0,
+      "postal_expense_eur": 16569.0
+    }
+  ],
+  "DQ-01": [
+    {
+      "check_id": "DQ-01",
+      "check_name": "Log profile",
+      "events": 561470,
+      "cases": 150370,
+      "first_event_date": "2000-01-01",
+      "last_event_date": "2013-06-18",
+      "distinct_activities": 11,
+      "events_per_case": 3.734
+    }
+  ],
+  "DQ-02": [
+    {
+      "check_id": "DQ-02",
+      "activity": "Create Fine",
+      "events": 150370,
+      "cases": 150370
+    },
+    {
+      "check_id": "DQ-02",
+      "activity": "Send Fine",
+      "events": 103987,
+      "cases": 103987
+    },
+    {
+      "check_id": "DQ-02",
+      "activity": "Add penalty",
+      "events": 79860,
+      "cases": 79860
+    },
+    {
+      "check_id": "DQ-02",
+      "activity": "Insert Fine Notification",
+      "events": 79860,
+      "cases": 79860
+    },
+    {
+      "check_id": "DQ-02",
+      "activity": "Payment",
+      "events": 77601,
+      "cases": 69715
+    },
+    {
+      "check_id": "DQ-02",
+      "activity": "Send for Credit Collection",
+      "events": 59013,
+      "cases": 59013
+    },
+    {
+      "check_id": "DQ-02",
+      "activity": "Insert Date Appeal to Prefecture",
+      "events": 4188,
+      "cases": 4188
+    },
+    {
+      "check_id": "DQ-02",
+      "activity": "Send Appeal to Prefecture",
+      "events": 4141,
+      "cases": 4141
+    },
+    {
+      "check_id": "DQ-02",
+      "activity": "Receive Result Appeal from Prefecture",
+      "events": 999,
+      "cases": 999
+    },
+    {
+      "check_id": "DQ-02",
+      "activity": "Notify Result Appeal to Offender",
+      "events": 896,
+      "cases": 896
+    },
+    {
+      "check_id": "DQ-02",
+      "activity": "Appeal to Judge",
+      "events": 555,
+      "cases": 555
+    }
+  ],
+  "DQ-03": [
+    {
+      "check_id": "DQ-03",
+      "cases_not_starting_with_create": 0,
+      "cases_with_multiple_create": 0,
+      "cases_without_create": 0
+    }
+  ],
+  "DQ-04": [
+    {
+      "check_id": "DQ-04",
+      "events_before_previous_event": 0
+    }
+  ],
+  "DQ-05": [
+    {
+      "check_id": "DQ-05",
+      "case_days_with_multiple_events": 9290
+    }
+  ],
+  "DQ-06": [
+    {
+      "check_id": "DQ-06",
+      "cases_with_payment": 69715,
+      "cases_sum_differs_from_total": 50,
+      "single_payment_mismatches": 18
+    }
+  ],
+  "DQ-07": [
+    {
+      "check_id": "DQ-07",
+      "zero_amount_fines": 36,
+      "missing_amount_fines": 0,
+      "fines_with_dismissal_code": 504,
+      "distinct_dismissal_codes": 24
+    }
+  ],
+  "DQ-08": [
+    {
+      "check_id": "DQ-08",
+      "appeal_date_inserted": 4188,
+      "appeal_sent_to_prefecture": 4141,
+      "result_received": 999,
+      "result_notified": 896,
+      "sent_without_result": 3185,
+      "result_without_send": 43
+    }
+  ],
+  "DQ-09": [
+    {
+      "check_id": "DQ-09",
+      "creation_year": "2000",
+      "fines": 15336,
+      "paid_before_send": 3055,
+      "sent_to_collection": 9220,
+      "sent_unpaid_not_collected": 733,
+      "pct_paid_before_send": 19.9
+    },
+    {
+      "check_id": "DQ-09",
+      "creation_year": "2001",
+      "fines": 12323,
+      "paid_before_send": 2524,
+      "sent_to_collection": 6734,
+      "sent_unpaid_not_collected": 1103,
+      "pct_paid_before_send": 20.5
+    },
+    {
+      "check_id": "DQ-09",
+      "creation_year": "2002",
+      "fines": 11555,
+      "paid_before_send": 2058,
+      "sent_to_collection": 4976,
+      "sent_unpaid_not_collected": 2242,
+      "pct_paid_before_send": 17.8
+    },
+    {
+      "check_id": "DQ-09",
+      "creation_year": "2003",
+      "fines": 8565,
+      "paid_before_send": 2304,
+      "sent_to_collection": 4300,
+      "sent_unpaid_not_collected": 896,
+      "pct_paid_before_send": 26.9
+    },
+    {
+      "check_id": "DQ-09",
+      "creation_year": "2004",
+      "fines": 12587,
+      "paid_before_send": 4009,
+      "sent_to_collection": 4194,
+      "sent_unpaid_not_collected": 2154,
+      "pct_paid_before_send": 31.9
+    },
+    {
+      "check_id": "DQ-09",
+      "creation_year": "2005",
+      "fines": 14511,
+      "paid_before_send": 5312,
+      "sent_to_collection": 4507,
+      "sent_unpaid_not_collected": 2435,
+      "pct_paid_before_send": 36.6
+    },
+    {
+      "check_id": "DQ-09",
+      "creation_year": "2006",
+      "fines": 15114,
+      "paid_before_send": 5764,
+      "sent_to_collection": 4110,
+      "sent_unpaid_not_collected": 2782,
+      "pct_paid_before_send": 38.1
+    },
+    {
+      "check_id": "DQ-09",
+      "creation_year": "2007",
+      "fines": 11290,
+      "paid_before_send": 3967,
+      "sent_to_collection": 3902,
+      "sent_unpaid_not_collected": 2232,
+      "pct_paid_before_send": 35.1
+    },
+    {
+      "check_id": "DQ-09",
+      "creation_year": "2008",
+      "fines": 12206,
+      "paid_before_send": 4077,
+      "sent_to_collection": 4416,
+      "sent_unpaid_not_collected": 2384,
+      "pct_paid_before_send": 33.4
+    },
+    {
+      "check_id": "DQ-09",
+      "creation_year": "2009",
+      "fines": 13018,
+      "paid_before_send": 4569,
+      "sent_to_collection": 4768,
+      "sent_unpaid_not_collected": 2384,
+      "pct_paid_before_send": 35.1
+    },
+    {
+      "check_id": "DQ-09",
+      "creation_year": "2010",
+      "fines": 8001,
+      "paid_before_send": 2636,
+      "sent_to_collection": 3142,
+      "sent_unpaid_not_collected": 1290,
+      "pct_paid_before_send": 32.9
+    },
+    {
+      "check_id": "DQ-09",
+      "creation_year": "2011",
+      "fines": 10306,
+      "paid_before_send": 2965,
+      "sent_to_collection": 4575,
+      "sent_unpaid_not_collected": 1470,
+      "pct_paid_before_send": 28.8
+    },
+    {
+      "check_id": "DQ-09",
+      "creation_year": "2012",
+      "fines": 4018,
+      "paid_before_send": 2633,
+      "sent_to_collection": 169,
+      "sent_unpaid_not_collected": 677,
+      "pct_paid_before_send": 65.5
+    },
+    {
+      "check_id": "DQ-09",
+      "creation_year": "2013",
+      "fines": 1540,
+      "paid_before_send": 510,
+      "sent_to_collection": 0,
+      "sent_unpaid_not_collected": 986,
+      "pct_paid_before_send": 33.1
+    }
+  ],
+  "DQ-10": [
+    {
+      "check_id": "DQ-10",
+      "n_payments": 1,
+      "cases": 62173
+    },
+    {
+      "check_id": "DQ-10",
+      "n_payments": 2,
+      "cases": 7366
+    },
+    {
+      "check_id": "DQ-10",
+      "n_payments": 3,
+      "cases": 123
+    },
+    {
+      "check_id": "DQ-10",
+      "n_payments": 4,
+      "cases": 19
+    },
+    {
+      "check_id": "DQ-10",
+      "n_payments": 5,
+      "cases": 7
+    },
+    {
+      "check_id": "DQ-10",
+      "n_payments": 6,
+      "cases": 10
+    },
+    {
+      "check_id": "DQ-10",
+      "n_payments": 7,
+      "cases": 6
+    },
+    {
+      "check_id": "DQ-10",
+      "n_payments": 8,
+      "cases": 2
+    },
+    {
+      "check_id": "DQ-10",
+      "n_payments": 10,
+      "cases": 6
+    },
+    {
+      "check_id": "DQ-10",
+      "n_payments": 11,
+      "cases": 1
+    },
+    {
+      "check_id": "DQ-10",
+      "n_payments": 12,
+      "cases": 1
+    },
+    {
+      "check_id": "DQ-10",
+      "n_payments": 15,
+      "cases": 1
+    }
+  ],
+  "PV-01": [
+    {
+      "query_id": "PV-01",
+      "distinct_variants": 231,
+      "cases_in_top_3": 123238,
+      "pct_in_top_3": 81.96,
+      "cases_in_top_10": 147460,
+      "pct_in_top_10": 98.06,
+      "variants_seen_once": 100
+    }
+  ],
+  "PV-02": [
+    {
+      "query_id": "PV-02",
+      "variant_rank": 1,
+      "variant": "Create Fine > Send Fine > Insert Fine Notification > Add penalty > Send for Credit Collection",
+      "cases": 56482,
+      "pct_of_cases": 37.56
+    },
+    {
+      "query_id": "PV-02",
+      "variant_rank": 2,
+      "variant": "Create Fine > Payment",
+      "cases": 46371,
+      "pct_of_cases": 30.84
+    },
+    {
+      "query_id": "PV-02",
+      "variant_rank": 3,
+      "variant": "Create Fine > Send Fine",
+      "cases": 20385,
+      "pct_of_cases": 13.56
+    },
+    {
+      "query_id": "PV-02",
+      "variant_rank": 4,
+      "variant": "Create Fine > Send Fine > Insert Fine Notification > Add penalty > Payment",
+      "cases": 9520,
+      "pct_of_cases": 6.33
+    },
+    {
+      "query_id": "PV-02",
+      "variant_rank": 5,
+      "variant": "Create Fine > Send Fine > Insert Fine Notification > Add penalty > Payment > Payment",
+      "cases": 3736,
+      "pct_of_cases": 2.48
+    },
+    {
+      "query_id": "PV-02",
+      "variant_rank": 6,
+      "variant": "Create Fine > Send Fine > Insert Fine Notification > Payment > Add penalty > Payment",
+      "cases": 3301,
+      "pct_of_cases": 2.2
+    },
+    {
+      "query_id": "PV-02",
+      "variant_rank": 7,
+      "variant": "Create Fine > Send Fine > Payment",
+      "cases": 3131,
+      "pct_of_cases": 2.08
+    },
+    {
+      "query_id": "PV-02",
+      "variant_rank": 8,
+      "variant": "Create Fine > Send Fine > Insert Fine Notification > Insert Date Appeal to Prefecture > Add penalty > Send Appeal to Prefecture",
+      "cases": 2497,
+      "pct_of_cases": 1.66
+    },
+    {
+      "query_id": "PV-02",
+      "variant_rank": 9,
+      "variant": "Create Fine > Send Fine > Insert Fine Notification > Add penalty > Payment > Send for Credit Collection",
+      "cases": 1515,
+      "pct_of_cases": 1.01
+    },
+    {
+      "query_id": "PV-02",
+      "variant_rank": 10,
+      "variant": "Create Fine > Send Fine > Insert Fine Notification > Payment > Add penalty > Send for Credit Collection",
+      "cases": 522,
+      "pct_of_cases": 0.35
+    }
+  ],
+  "PV-03": [
+    {
+      "query_id": "PV-03",
+      "from_activity": "Create Fine",
+      "to_activity": "Send Fine",
+      "transitions": 103392,
+      "avg_wait_days": 87.6
+    },
+    {
+      "query_id": "PV-03",
+      "from_activity": "Send Fine",
+      "to_activity": "Insert Fine Notification",
+      "transitions": 79757,
+      "avg_wait_days": 17.4
+    },
+    {
+      "query_id": "PV-03",
+      "from_activity": "Insert Fine Notification",
+      "to_activity": "Add penalty",
+      "transitions": 72334,
+      "avg_wait_days": 60.0
+    },
+    {
+      "query_id": "PV-03",
+      "from_activity": "Add penalty",
+      "to_activity": "Send for Credit Collection",
+      "transitions": 57182,
+      "avg_wait_days": 527.4
+    },
+    {
+      "query_id": "PV-03",
+      "from_activity": "Create Fine",
+      "to_activity": "Payment",
+      "transitions": 46952,
+      "avg_wait_days": 10.5
+    },
+    {
+      "query_id": "PV-03",
+      "from_activity": "Add penalty",
+      "to_activity": "Payment",
+      "transitions": 18621,
+      "avg_wait_days": 161.0
+    },
+    {
+      "query_id": "PV-03",
+      "from_activity": "Payment",
+      "to_activity": "Payment",
+      "transitions": 4306,
+      "avg_wait_days": 95.9
+    },
+    {
+      "query_id": "PV-03",
+      "from_activity": "Payment",
+      "to_activity": "Add penalty",
+      "transitions": 3902,
+      "avg_wait_days": 33.2
+    },
+    {
+      "query_id": "PV-03",
+      "from_activity": "Insert Fine Notification",
+      "to_activity": "Payment",
+      "transitions": 3891,
+      "avg_wait_days": 26.6
+    },
+    {
+      "query_id": "PV-03",
+      "from_activity": "Insert Fine Notification",
+      "to_activity": "Insert Date Appeal to Prefecture",
+      "transitions": 3327,
+      "avg_wait_days": 33.2
+    },
+    {
+      "query_id": "PV-03",
+      "from_activity": "Send Fine",
+      "to_activity": "Payment",
+      "transitions": 3300,
+      "avg_wait_days": 49.7
+    },
+    {
+      "query_id": "PV-03",
+      "from_activity": "Insert Date Appeal to Prefecture",
+      "to_activity": "Add penalty",
+      "transitions": 2933,
+      "avg_wait_days": 24.1
+    },
+    {
+      "query_id": "PV-03",
+      "from_activity": "Add penalty",
+      "to_activity": "Send Appeal to Prefecture",
+      "transitions": 2915,
+      "avg_wait_days": 229.7
+    },
+    {
+      "query_id": "PV-03",
+      "from_activity": "Payment",
+      "to_activity": "Send for Credit Collection",
+      "transitions": 1538,
+      "avg_wait_days": 444.3
+    },
+    {
+      "query_id": "PV-03",
+      "from_activity": "Insert Date Appeal to Prefecture",
+      "to_activity": "Send Appeal to Prefecture",
+      "transitions": 1159,
+      "avg_wait_days": 126.2
+    },
+    {
+      "query_id": "PV-03",
+      "from_activity": "Receive Result Appeal from Prefecture",
+      "to_activity": "Notify Result Appeal to Offender",
+      "transitions": 829,
+      "avg_wait_days": 29.2
+    },
+    {
+      "query_id": "PV-03",
+      "from_activity": "Add penalty",
+      "to_activity": "Insert Date Appeal to Prefecture",
+      "transitions": 658,
+      "avg_wait_days": 38.0
+    },
+    {
+      "query_id": "PV-03",
+      "from_activity": "Send Appeal to Prefecture",
+      "to_activity": "Receive Result Appeal from Prefecture",
+      "transitions": 606,
+      "avg_wait_days": 53.1
+    },
+    {
+      "query_id": "PV-03",
+      "from_activity": "Payment",
+      "to_activity": "Send Fine",
+      "transitions": 569,
+      "avg_wait_days": 44.7
+    },
+    {
+      "query_id": "PV-03",
+      "from_activity": "Notify Result Appeal to Offender",
+      "to_activity": "Payment",
+      "transitions": 391,
+      "avg_wait_days": 86.7
+    },
+    {
+      "query_id": "PV-03",
+      "from_activity": "Add penalty",
+      "to_activity": "Receive Result Appeal from Prefecture",
+      "transitions": 351,
+      "avg_wait_days": 50.0
+    },
+    {
+      "query_id": "PV-03",
+      "from_activity": "Send Appeal to Prefecture",
+      "to_activity": "Add penalty",
+      "transitions": 347,
+      "avg_wait_days": 22.5
+    },
+    {
+      "query_id": "PV-03",
+      "from_activity": "Insert Fine Notification",
+      "to_activity": "Appeal to Judge",
+      "transitions": 290,
+      "avg_wait_days": 30.3
+    },
+    {
+      "query_id": "PV-03",
+      "from_activity": "Appeal to Judge",
+      "to_activity": "Add penalty",
+      "transitions": 281,
+      "avg_wait_days": 28.7
+    },
+    {
+      "query_id": "PV-03",
+      "from_activity": "Notify Result Appeal to Offender",
+      "to_activity": "Send for Credit Collection",
+      "transitions": 257,
+      "avg_wait_days": 595.2
+    },
+    {
+      "query_id": "PV-03",
+      "from_activity": "Send Fine",
+      "to_activity": "Insert Date Appeal to Prefecture",
+      "transitions": 161,
+      "avg_wait_days": 36.3
+    },
+    {
+      "query_id": "PV-03",
+      "from_activity": "Notify Result Appeal to Offender",
+      "to_activity": "Appeal to Judge",
+      "transitions": 145,
+      "avg_wait_days": 23.5
+    }
+  ],
+  "PV-04": [
+    {
+      "query_id": "PV-04",
+      "outcome_code": "A",
+      "outcome": "Paid before the fine was sent",
+      "fines": 46383,
+      "pct_of_fines": 30.85,
+      "fine_amount_eur": 1735547.98,
+      "paid_amount_eur": 1737087.94
+    },
+    {
+      "query_id": "PV-04",
+      "outcome_code": "C",
+      "outcome": "Sent, paid, not sent to collection",
+      "fines": 21206,
+      "pct_of_fines": 14.1,
+      "fine_amount_eur": 971695.11,
+      "paid_amount_eur": 1748666.75
+    },
+    {
+      "query_id": "PV-04",
+      "outcome_code": "D",
+      "outcome": "Sent to collection after a payment",
+      "fines": 2126,
+      "pct_of_fines": 1.41,
+      "fine_amount_eur": 99691.1,
+      "paid_amount_eur": 115709.84
+    },
+    {
+      "query_id": "PV-04",
+      "outcome_code": "E",
+      "outcome": "Sent to collection, no payment recorded",
+      "fines": 56887,
+      "pct_of_fines": 37.83,
+      "fine_amount_eur": 2793883.63,
+      "paid_amount_eur": 0.0
+    },
+    {
+      "query_id": "PV-04",
+      "outcome_code": "F",
+      "outcome": "Sent, no payment, not sent to collection",
+      "fines": 23768,
+      "pct_of_fines": 15.81,
+      "fine_amount_eur": 1123033.82,
+      "paid_amount_eur": 0.0
+    }
+  ],
+  "PV-05": [
+    {
+      "query_id": "PV-05",
+      "outcome_code": "A",
+      "outcome": "Paid before the fine was sent",
+      "fines": 38600,
+      "pct_of_fines": 29.79,
+      "fine_amount_eur": 1408470.23,
+      "paid_amount_eur": 1410001.29,
+      "postal_expense_eur": 0.0
+    },
+    {
+      "query_id": "PV-05",
+      "outcome_code": "C",
+      "outcome": "Sent, paid, not sent to collection",
+      "fines": 18730,
+      "pct_of_fines": 14.45,
+      "fine_amount_eur": 843256.44,
+      "paid_amount_eur": 1496220.84,
+      "postal_expense_eur": 213698.8
+    },
+    {
+      "query_id": "PV-05",
+      "outcome_code": "D",
+      "outcome": "Sent to collection after a payment",
+      "fines": 1961,
+      "pct_of_fines": 1.51,
+      "fine_amount_eur": 89362.1,
+      "paid_amount_eur": 104155.94,
+      "postal_expense_eur": 22513.99
+    },
+    {
+      "query_id": "PV-05",
+      "outcome_code": "E",
+      "outcome": "Sent to collection, no payment recorded",
+      "fines": 50407,
+      "pct_of_fines": 38.9,
+      "fine_amount_eur": 2410418.63,
+      "paid_amount_eur": 0.0,
+      "postal_expense_eur": 570542.94
+    },
+    {
+      "query_id": "PV-05",
+      "outcome_code": "F",
+      "outcome": "Sent, no payment, not sent to collection",
+      "fines": 19885,
+      "pct_of_fines": 15.35,
+      "fine_amount_eur": 882680.82,
+      "paid_amount_eur": 0.0,
+      "postal_expense_eur": 232948.73
+    }
+  ],
+  "PV-06": [
+    {
+      "query_id": "PV-06",
+      "fines": 129583,
+      "fine_amount_eur": 5634188.22,
+      "paid_amount_eur": 3010378.07,
+      "postal_expense_eur": 1039704.46,
+      "postal_expense_on_unpaid_eur": 803491.67,
+      "fine_amount_collected_no_payment_eur": 2410418.63,
+      "fine_amount_unpaid_not_collected_eur": 882680.82
+    }
+  ],
+  "PV-07": [
+    {
+      "query_id": "PV-07",
+      "f_group": "No notification recorded",
+      "fines": 16782,
+      "pct_of_f": 84.4,
+      "fine_amount_eur": 686557.67
+    },
+    {
+      "query_id": "PV-07",
+      "f_group": "Appeal recorded",
+      "fines": 2634,
+      "pct_of_f": 13.25,
+      "fine_amount_eur": 175181.66
+    },
+    {
+      "query_id": "PV-07",
+      "f_group": "Dismissal code on Create Fine",
+      "fines": 469,
+      "pct_of_f": 2.36,
+      "fine_amount_eur": 20941.49
+    }
+  ],
+  "PV-08": [
+    {
+      "query_id": "PV-08",
+      "payment_stage": "After penalty",
+      "fines": 11808,
+      "pct_of_c": 63.04
+    },
+    {
+      "query_id": "PV-08",
+      "payment_stage": "After notification, before penalty",
+      "fines": 3339,
+      "pct_of_c": 17.83
+    },
+    {
+      "query_id": "PV-08",
+      "payment_stage": "After sending, before notification",
+      "fines": 3092,
+      "pct_of_c": 16.51
+    },
+    {
+      "query_id": "PV-08",
+      "payment_stage": "Before sending",
+      "fines": 491,
+      "pct_of_c": 2.62
+    }
+  ],
+  "PV-09": [
+    {
+      "query_id": "PV-09",
+      "creation_year": "2000",
+      "fines": 15336,
+      "pct_a_paid_before_send": 19.9,
+      "pct_c_sent_paid": 15.2,
+      "pct_sent_to_collection": 60.1,
+      "pct_f_unpaid_not_collected": 4.8
+    },
+    {
+      "query_id": "PV-09",
+      "creation_year": "2001",
+      "fines": 12323,
+      "pct_a_paid_before_send": 20.5,
+      "pct_c_sent_paid": 15.9,
+      "pct_sent_to_collection": 54.6,
+      "pct_f_unpaid_not_collected": 9.0
+    },
+    {
+      "query_id": "PV-09",
+      "creation_year": "2002",
+      "fines": 11555,
+      "pct_a_paid_before_send": 17.8,
+      "pct_c_sent_paid": 19.7,
+      "pct_sent_to_collection": 43.1,
+      "pct_f_unpaid_not_collected": 19.4
+    },
+    {
+      "query_id": "PV-09",
+      "creation_year": "2003",
+      "fines": 8565,
+      "pct_a_paid_before_send": 26.9,
+      "pct_c_sent_paid": 12.4,
+      "pct_sent_to_collection": 50.2,
+      "pct_f_unpaid_not_collected": 10.5
+    },
+    {
+      "query_id": "PV-09",
+      "creation_year": "2004",
+      "fines": 12587,
+      "pct_a_paid_before_send": 31.9,
+      "pct_c_sent_paid": 17.7,
+      "pct_sent_to_collection": 33.3,
+      "pct_f_unpaid_not_collected": 17.1
+    },
+    {
+      "query_id": "PV-09",
+      "creation_year": "2005",
+      "fines": 14511,
+      "pct_a_paid_before_send": 36.6,
+      "pct_c_sent_paid": 15.6,
+      "pct_sent_to_collection": 31.1,
+      "pct_f_unpaid_not_collected": 16.8
+    },
+    {
+      "query_id": "PV-09",
+      "creation_year": "2006",
+      "fines": 15114,
+      "pct_a_paid_before_send": 38.1,
+      "pct_c_sent_paid": 16.3,
+      "pct_sent_to_collection": 27.2,
+      "pct_f_unpaid_not_collected": 18.4
+    },
+    {
+      "query_id": "PV-09",
+      "creation_year": "2007",
+      "fines": 11290,
+      "pct_a_paid_before_send": 35.1,
+      "pct_c_sent_paid": 10.5,
+      "pct_sent_to_collection": 34.6,
+      "pct_f_unpaid_not_collected": 19.8
+    },
+    {
+      "query_id": "PV-09",
+      "creation_year": "2008",
+      "fines": 12206,
+      "pct_a_paid_before_send": 33.4,
+      "pct_c_sent_paid": 10.9,
+      "pct_sent_to_collection": 36.2,
+      "pct_f_unpaid_not_collected": 19.5
+    },
+    {
+      "query_id": "PV-09",
+      "creation_year": "2009",
+      "fines": 13018,
+      "pct_a_paid_before_send": 35.1,
+      "pct_c_sent_paid": 10.0,
+      "pct_sent_to_collection": 36.6,
+      "pct_f_unpaid_not_collected": 18.3
+    },
+    {
+      "query_id": "PV-09",
+      "creation_year": "2010",
+      "fines": 8001,
+      "pct_a_paid_before_send": 32.9,
+      "pct_c_sent_paid": 11.7,
+      "pct_sent_to_collection": 39.3,
+      "pct_f_unpaid_not_collected": 16.1
+    },
+    {
+      "query_id": "PV-09",
+      "creation_year": "2011",
+      "fines": 10306,
+      "pct_a_paid_before_send": 28.8,
+      "pct_c_sent_paid": 12.6,
+      "pct_sent_to_collection": 44.4,
+      "pct_f_unpaid_not_collected": 14.3
+    },
+    {
+      "query_id": "PV-09",
+      "creation_year": "2012",
+      "fines": 4018,
+      "pct_a_paid_before_send": 65.5,
+      "pct_c_sent_paid": 13.4,
+      "pct_sent_to_collection": 4.2,
+      "pct_f_unpaid_not_collected": 16.8
+    },
+    {
+      "query_id": "PV-09",
+      "creation_year": "2013",
+      "fines": 1540,
+      "pct_a_paid_before_send": 33.1,
+      "pct_c_sent_paid": 2.9,
+      "pct_sent_to_collection": 0.0,
+      "pct_f_unpaid_not_collected": 64.0
+    }
+  ],
+  "PV-10": [
+    {
+      "query_id": "PV-10",
+      "appeal_outcome": "No payment, not sent to collection",
+      "fines": 2634
+    },
+    {
+      "query_id": "PV-10",
+      "appeal_outcome": "Paid, not sent to collection",
+      "fines": 686
+    },
+    {
+      "query_id": "PV-10",
+      "appeal_outcome": "Sent to collection",
+      "fines": 380
+    }
+  ],
+  "SL-01": [
+    {
+      "query_id": "SL-01",
+      "milestone": "Create Fine -> Send Fine",
+      "cases": 103987,
+      "avg_days": 87.5,
+      "p25_days": 54,
+      "median_days": 88,
+      "p75_days": 121,
+      "p90_days": 136
+    },
+    {
+      "query_id": "SL-01",
+      "milestone": "Send Fine -> Insert Fine Notification",
+      "cases": 79860,
+      "avg_days": 17.4,
+      "p25_days": 9,
+      "median_days": 15,
+      "p75_days": 22,
+      "p90_days": 30
+    },
+    {
+      "query_id": "SL-01",
+      "milestone": "Insert Fine Notification -> Add penalty",
+      "cases": 79860,
+      "avg_days": 60.0,
+      "p25_days": 60,
+      "median_days": 60,
+      "p75_days": 60,
+      "p90_days": 60
+    },
+    {
+      "query_id": "SL-01",
+      "milestone": "Add penalty -> Send for Credit Collection",
+      "cases": 59013,
+      "avg_days": 528.2,
+      "p25_days": 385,
+      "median_days": 488,
+      "p75_days": 614,
+      "p90_days": 787
+    },
+    {
+      "query_id": "SL-01",
+      "milestone": "Create Fine -> Send for Credit Collection",
+      "cases": 59013,
+      "avg_days": 690.5,
+      "p25_days": 559,
+      "median_days": 638,
+      "p75_days": 774,
+      "p90_days": 987
+    },
+    {
+      "query_id": "SL-01",
+      "milestone": "Create Fine -> first Payment",
+      "cases": 69715,
+      "avg_days": 97.5,
+      "p25_days": 3,
+      "median_days": 8,
+      "p75_days": 132,
+      "p90_days": 338
+    }
+  ],
+  "SL-02": [
+    {
+      "query_id": "SL-02",
+      "creation_year": "2000",
+      "fines_created": 15336,
+      "fines_sent": 12281,
+      "sent_after_90_days": 1020,
+      "pct_sent_after_90_days": 8.3,
+      "sent_after_60_days": 3171,
+      "median_create_to_send_days": 50
+    },
+    {
+      "query_id": "SL-02",
+      "creation_year": "2001",
+      "fines_created": 12323,
+      "fines_sent": 9799,
+      "sent_after_90_days": 1947,
+      "pct_sent_after_90_days": 19.9,
+      "sent_after_60_days": 5142,
+      "median_create_to_send_days": 64
+    },
+    {
+      "query_id": "SL-02",
+      "creation_year": "2002",
+      "fines_created": 11555,
+      "fines_sent": 9497,
+      "sent_after_90_days": 1368,
+      "pct_sent_after_90_days": 14.4,
+      "sent_after_60_days": 4778,
+      "median_create_to_send_days": 61
+    },
+    {
+      "query_id": "SL-02",
+      "creation_year": "2003",
+      "fines_created": 8565,
+      "fines_sent": 6261,
+      "sent_after_90_days": 3486,
+      "pct_sent_after_90_days": 55.7,
+      "sent_after_60_days": 5317,
+      "median_create_to_send_days": 93
+    },
+    {
+      "query_id": "SL-02",
+      "creation_year": "2004",
+      "fines_created": 12587,
+      "fines_sent": 8578,
+      "sent_after_90_days": 7924,
+      "pct_sent_after_90_days": 92.4,
+      "sent_after_60_days": 8333,
+      "median_create_to_send_days": 129
+    },
+    {
+      "query_id": "SL-02",
+      "creation_year": "2005",
+      "fines_created": 14511,
+      "fines_sent": 9199,
+      "sent_after_90_days": 8882,
+      "pct_sent_after_90_days": 96.6,
+      "sent_after_60_days": 8985,
+      "median_create_to_send_days": 124
+    },
+    {
+      "query_id": "SL-02",
+      "creation_year": "2006",
+      "fines_created": 15114,
+      "fines_sent": 9350,
+      "sent_after_90_days": 8878,
+      "pct_sent_after_90_days": 95.0,
+      "sent_after_60_days": 8921,
+      "median_create_to_send_days": 128
+    },
+    {
+      "query_id": "SL-02",
+      "creation_year": "2007",
+      "fines_created": 11290,
+      "fines_sent": 7323,
+      "sent_after_90_days": 4783,
+      "pct_sent_after_90_days": 65.3,
+      "sent_after_60_days": 6813,
+      "median_create_to_send_days": 105
+    },
+    {
+      "query_id": "SL-02",
+      "creation_year": "2008",
+      "fines_created": 12206,
+      "fines_sent": 8129,
+      "sent_after_90_days": 3433,
+      "pct_sent_after_90_days": 42.2,
+      "sent_after_60_days": 6525,
+      "median_create_to_send_days": 83
+    },
+    {
+      "query_id": "SL-02",
+      "creation_year": "2009",
+      "fines_created": 13018,
+      "fines_sent": 8449,
+      "sent_after_90_days": 6014,
+      "pct_sent_after_90_days": 71.2,
+      "sent_after_60_days": 7907,
+      "median_create_to_send_days": 106
+    },
+    {
+      "query_id": "SL-02",
+      "creation_year": "2010",
+      "fines_created": 8001,
+      "fines_sent": 5365,
+      "sent_after_90_days": 1061,
+      "pct_sent_after_90_days": 19.8,
+      "sent_after_60_days": 2880,
+      "median_create_to_send_days": 63
+    },
+    {
+      "query_id": "SL-02",
+      "creation_year": "2011",
+      "fines_created": 10306,
+      "fines_sent": 7341,
+      "sent_after_90_days": 745,
+      "pct_sent_after_90_days": 10.1,
+      "sent_after_60_days": 1669,
+      "median_create_to_send_days": 52
+    },
+    {
+      "query_id": "SL-02",
+      "creation_year": "2012",
+      "fines_created": 4018,
+      "fines_sent": 1385,
+      "sent_after_90_days": 189,
+      "pct_sent_after_90_days": 13.6,
+      "sent_after_60_days": 552,
+      "median_create_to_send_days": 54
+    },
+    {
+      "query_id": "SL-02",
+      "creation_year": "2013",
+      "fines_created": 1540,
+      "fines_sent": 1030,
+      "sent_after_90_days": 42,
+      "pct_sent_after_90_days": 4.1,
+      "sent_after_60_days": 118,
+      "median_create_to_send_days": 35
+    }
+  ],
+  "SL-03": [
+    {
+      "query_id": "SL-03",
+      "cohort": "Created after 2010-06-18",
+      "fines_sent": 13004,
+      "sent_after_90_days": 1194,
+      "pct_sent_after_90_days": 9.18,
+      "sent_after_120_days": 543,
+      "pct_sent_after_120_days": 4.18
+    },
+    {
+      "query_id": "SL-03",
+      "cohort": "Mature cohort",
+      "fines_sent": 90983,
+      "sent_after_90_days": 48578,
+      "pct_sent_after_90_days": 53.39,
+      "sent_after_120_days": 26012,
+      "pct_sent_after_120_days": 28.59
+    },
+    {
+      "query_id": "SL-03",
+      "cohort": "Full log",
+      "fines_sent": 103987,
+      "sent_after_90_days": 49772,
+      "pct_sent_after_90_days": 47.86,
+      "sent_after_120_days": 26555,
+      "pct_sent_after_120_days": 25.54
+    }
+  ],
+  "SL-04": [
+    {
+      "query_id": "SL-04",
+      "dispatch_band": "1. 0-30 days",
+      "fines_sent": 4412,
+      "pct_sent_paid": 20.8,
+      "pct_sent_to_collection": 68.5,
+      "pct_unpaid_not_collected": 10.7
+    },
+    {
+      "query_id": "SL-04",
+      "dispatch_band": "2. 31-60 days",
+      "fines_sent": 18954,
+      "pct_sent_paid": 21.7,
+      "pct_sent_to_collection": 65.1,
+      "pct_unpaid_not_collected": 13.1
+    },
+    {
+      "query_id": "SL-04",
+      "dispatch_band": "3. 61-90 days",
+      "fines_sent": 19039,
+      "pct_sent_paid": 19.1,
+      "pct_sent_to_collection": 60.0,
+      "pct_unpaid_not_collected": 21.0
+    },
+    {
+      "query_id": "SL-04",
+      "dispatch_band": "4. 91-120 days",
+      "fines_sent": 22566,
+      "pct_sent_paid": 19.1,
+      "pct_sent_to_collection": 55.6,
+      "pct_unpaid_not_collected": 25.3
+    },
+    {
+      "query_id": "SL-04",
+      "dispatch_band": "5. 121-150 days",
+      "fines_sent": 23826,
+      "pct_sent_paid": 22.8,
+      "pct_sent_to_collection": 50.0,
+      "pct_unpaid_not_collected": 27.2
+    },
+    {
+      "query_id": "SL-04",
+      "dispatch_band": "6. 151+ days",
+      "fines_sent": 2186,
+      "pct_sent_paid": 14.5,
+      "pct_sent_to_collection": 51.9,
+      "pct_unpaid_not_collected": 33.6
+    }
+  ],
+  "SL-05": [
+    {
+      "query_id": "SL-05",
+      "period": "2000-2003",
+      "dispatch_sla": "Sent within 90 days",
+      "fines_sent": 30017,
+      "pct_sent_paid": 21.1,
+      "pct_sent_to_collection": 66.5,
+      "pct_unpaid_not_collected": 12.3
+    },
+    {
+      "query_id": "SL-05",
+      "period": "2000-2003",
+      "dispatch_sla": "Sent after 90 days",
+      "fines_sent": 7821,
+      "pct_sent_paid": 16.5,
+      "pct_sent_to_collection": 67.2,
+      "pct_unpaid_not_collected": 16.3
+    },
+    {
+      "query_id": "SL-05",
+      "period": "2004-2006",
+      "dispatch_sla": "Sent within 90 days",
+      "fines_sent": 1443,
+      "pct_sent_paid": 24.3,
+      "pct_sent_to_collection": 58.5,
+      "pct_unpaid_not_collected": 17.3
+    },
+    {
+      "query_id": "SL-05",
+      "period": "2004-2006",
+      "dispatch_sla": "Sent after 90 days",
+      "fines_sent": 25684,
+      "pct_sent_paid": 25.7,
+      "pct_sent_to_collection": 46.6,
+      "pct_unpaid_not_collected": 27.7
+    },
+    {
+      "query_id": "SL-05",
+      "period": "2007-2010 (to 18 Jun)",
+      "dispatch_sla": "Sent within 90 days",
+      "fines_sent": 10945,
+      "pct_sent_paid": 18.0,
+      "pct_sent_to_collection": 54.5,
+      "pct_unpaid_not_collected": 27.4
+    },
+    {
+      "query_id": "SL-05",
+      "period": "2007-2010 (to 18 Jun)",
+      "dispatch_sla": "Sent after 90 days",
+      "fines_sent": 15073,
+      "pct_sent_paid": 14.4,
+      "pct_sent_to_collection": 55.5,
+      "pct_unpaid_not_collected": 30.1
+    }
+  ],
+  "SL-06": [
+    {
+      "query_id": "SL-06",
+      "notification_to_penalty_days": 60,
+      "cases": 79860
+    }
+  ],
+  "SL-07": [
+    {
+      "query_id": "SL-07",
+      "fines_paid_before_send": 46383,
+      "pct_paid_within_30_days": 91.4,
+      "pct_paid_within_60_days": 97.6
+    }
+  ],
+  "SL-08": [
+    {
+      "query_id": "SL-08",
+      "creation_year": "2000",
+      "fines_sent_to_collection": 9220,
+      "avg_penalty_to_collection_days": 507.0,
+      "avg_create_to_collection_days": 646.0
+    },
+    {
+      "query_id": "SL-08",
+      "creation_year": "2001",
+      "fines_sent_to_collection": 6734,
+      "avg_penalty_to_collection_days": 418.0,
+      "avg_create_to_collection_days": 567.0
+    },
+    {
+      "query_id": "SL-08",
+      "creation_year": "2002",
+      "fines_sent_to_collection": 4976,
+      "avg_penalty_to_collection_days": 568.0,
+      "avg_create_to_collection_days": 706.0
+    },
+    {
+      "query_id": "SL-08",
+      "creation_year": "2003",
+      "fines_sent_to_collection": 4300,
+      "avg_penalty_to_collection_days": 414.0,
+      "avg_create_to_collection_days": 579.0
+    },
+    {
+      "query_id": "SL-08",
+      "creation_year": "2004",
+      "fines_sent_to_collection": 4194,
+      "avg_penalty_to_collection_days": 414.0,
+      "avg_create_to_collection_days": 611.0
+    },
+    {
+      "query_id": "SL-08",
+      "creation_year": "2005",
+      "fines_sent_to_collection": 4507,
+      "avg_penalty_to_collection_days": 474.0,
+      "avg_create_to_collection_days": 674.0
+    },
+    {
+      "query_id": "SL-08",
+      "creation_year": "2006",
+      "fines_sent_to_collection": 4110,
+      "avg_penalty_to_collection_days": 795.0,
+      "avg_create_to_collection_days": 994.0
+    },
+    {
+      "query_id": "SL-08",
+      "creation_year": "2007",
+      "fines_sent_to_collection": 3902,
+      "avg_penalty_to_collection_days": 457.0,
+      "avg_create_to_collection_days": 634.0
+    },
+    {
+      "query_id": "SL-08",
+      "creation_year": "2008",
+      "fines_sent_to_collection": 4416,
+      "avg_penalty_to_collection_days": 609.0,
+      "avg_create_to_collection_days": 772.0
+    },
+    {
+      "query_id": "SL-08",
+      "creation_year": "2009",
+      "fines_sent_to_collection": 4768,
+      "avg_penalty_to_collection_days": 735.0,
+      "avg_create_to_collection_days": 910.0
+    },
+    {
+      "query_id": "SL-08",
+      "creation_year": "2010",
+      "fines_sent_to_collection": 1241,
+      "avg_penalty_to_collection_days": 568.0,
+      "avg_create_to_collection_days": 722.0
+    }
+  ],
+  "SL-09": [
+    {
+      "query_id": "SL-09",
+      "milestone": "Send for Credit Collection",
+      "cases": 48516,
+      "pct_within_2_years": 71.3,
+      "pct_within_3_years": 95.6,
+      "pct_within_4_years": 99.6
+    },
+    {
+      "query_id": "SL-09",
+      "milestone": "First Payment",
+      "cases": 54598,
+      "pct_within_2_years": 98.6,
+      "pct_within_3_years": 99.9,
+      "pct_within_4_years": 100.0
+    }
+  ],
+  "automation_sizing_scenarios": [
+    {
+      "scenario": "low",
+      "hourly_cost_eur": 20,
+      "dispatch_fines_flagged_per_year": 5159,
+      "dispatch_minutes_saved_per_fine": 2,
+      "dispatch_hours_saved_per_year": 172.0,
+      "dispatch_value_eur_per_year": 3439,
+      "notified_fines_per_year": 5588,
+      "unpaid_notified_fines_per_year": 5264,
+      "reminder_reach": 0.5,
+      "reminder_extra_payment_share": 0.02,
+      "reminder_extra_payers_per_year": 52.6,
+      "appeals_without_result_per_year": 236.6,
+      "appeal_review_minutes": 5,
+      "appeal_review_hours_per_year": 19.7,
+      "appeal_review_value_eur_per_year": 394
+    },
+    {
+      "scenario": "base",
+      "hourly_cost_eur": 25,
+      "dispatch_fines_flagged_per_year": 5159,
+      "dispatch_minutes_saved_per_fine": 4,
+      "dispatch_hours_saved_per_year": 343.9,
+      "dispatch_value_eur_per_year": 8598,
+      "notified_fines_per_year": 5588,
+      "unpaid_notified_fines_per_year": 5264,
+      "reminder_reach": 0.7,
+      "reminder_extra_payment_share": 0.05,
+      "reminder_extra_payers_per_year": 184.2,
+      "appeals_without_result_per_year": 236.6,
+      "appeal_review_minutes": 10,
+      "appeal_review_hours_per_year": 39.4,
+      "appeal_review_value_eur_per_year": 986
+    },
+    {
+      "scenario": "high",
+      "hourly_cost_eur": 30,
+      "dispatch_fines_flagged_per_year": 5159,
+      "dispatch_minutes_saved_per_fine": 6,
+      "dispatch_hours_saved_per_year": 515.9,
+      "dispatch_value_eur_per_year": 15477,
+      "notified_fines_per_year": 5588,
+      "unpaid_notified_fines_per_year": 5264,
+      "reminder_reach": 0.9,
+      "reminder_extra_payment_share": 0.08,
+      "reminder_extra_payers_per_year": 379.0,
+      "appeals_without_result_per_year": 236.6,
+      "appeal_review_minutes": 15,
+      "appeal_review_hours_per_year": 59.2,
+      "appeal_review_value_eur_per_year": 1775
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+query_id,period,dispatch_sla,fines_sent,pct_sent_paid,pct_sent_to_collection,pct_unpaid_not_collected
+SL-05,2000-2003,Sent within 90 days,30017,21.1,66.5,12.3
+SL-05,2000-2003,Sent after 90 days,7821,16.5,67.2,16.3
+SL-05,2004-2006,Sent within 90 days,1443,24.3,58.5,17.3
+SL-05,2004-2006,Sent after 90 days,25684,25.7,46.6,27.7
+SL-05,2007-2010 (to 18 Jun),Sent within 90 days,10945,18.0,54.5,27.4
+SL-05,2007-2010 (to 18 Jun),Sent after 90 days,15073,14.4,55.5,30.1

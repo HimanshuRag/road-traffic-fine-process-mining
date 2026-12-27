@@ -1,0 +1,4 @@
+query_id,appeal_outcome,fines
+PV-10,"No payment, not sent to collection",2634
+PV-10,"Paid, not sent to collection",686
+PV-10,Sent to collection,380

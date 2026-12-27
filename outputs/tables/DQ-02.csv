@@ -1,0 +1,12 @@
+check_id,activity,events,cases
+DQ-02,Create Fine,150370,150370
+DQ-02,Send Fine,103987,103987
+DQ-02,Add penalty,79860,79860
+DQ-02,Insert Fine Notification,79860,79860
+DQ-02,Payment,77601,69715
+DQ-02,Send for Credit Collection,59013,59013
+DQ-02,Insert Date Appeal to Prefecture,4188,4188
+DQ-02,Send Appeal to Prefecture,4141,4141
+DQ-02,Receive Result Appeal from Prefecture,999,999
+DQ-02,Notify Result Appeal to Offender,896,896
+DQ-02,Appeal to Judge,555,555

@@ -1,0 +1,7 @@
+query_id,milestone,cases,avg_days,p25_days,median_days,p75_days,p90_days
+SL-01,Create Fine -> Send Fine,103987,87.5,54,88,121,136
+SL-01,Send Fine -> Insert Fine Notification,79860,17.4,9,15,22,30
+SL-01,Insert Fine Notification -> Add penalty,79860,60.0,60,60,60,60
+SL-01,Add penalty -> Send for Credit Collection,59013,528.2,385,488,614,787
+SL-01,Create Fine -> Send for Credit Collection,59013,690.5,559,638,774,987
+SL-01,Create Fine -> first Payment,69715,97.5,3,8,132,338

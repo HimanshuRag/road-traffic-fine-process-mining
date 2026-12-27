@@ -1,0 +1,4 @@
+query_id,f_group,fines,pct_of_f,fine_amount_eur
+PV-07,No notification recorded,16782,84.4,686557.67
+PV-07,Appeal recorded,2634,13.25,175181.66
+PV-07,Dismissal code on Create Fine,469,2.36,20941.49
